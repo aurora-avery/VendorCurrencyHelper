@@ -13,8 +13,11 @@ No configuration needed. Open a vendor, see your balance.
 - **Automatic currency detection** — scans every item on the vendor at open time and identifies all non-gold cost currencies, whether they live in the **Currency Tab** (e.g. Valor Points, Flightstones) or your **bags / Warband storage** (e.g. Tricky Treats, holiday event tokens).
 
 - **Up to 3 distinct currencies shown side-by-side** — each displayed as a count + 16 px icon, neatly tiled from left to right inside the frame, matching the clean aesthetic of the native gold display on the right.
- ![DecorMapPins showing vendor icons on the Broken Isles map](VendorCurrencyHelperMultipleCurrenciesDisplay.png)
- ![DecorMapPins showing vendor icons on the Broken Isles map](VendorCurrencyHelper3Items.png)
+<p align="center">
+  <img src="VendorCurrencyHelper3Items.png" width="320" alt="Vendor window showing three currencies in the bottom-left corner">
+  <img src="VendorCurrencyHelperMultipleCurrenciesDisplay.png" width="320" alt="Tricky Treat Trader window showing a holiday token count">
+</p>
+
 
 - **Interactive tooltips** — hovering over any currency slot shows the full item or currency tooltip so you always know exactly what you're spending.
 
