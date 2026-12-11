@@ -92,6 +92,13 @@ The frame is anchored `BOTTOMLEFT` of `MerchantFrame` and stretches right. If yo
 
 ---
 
+## Changelog
+
+### 1.0.4
+- Updated for Patch 12.1.7 (Interface 120107). No code changes needed.
+
+---
+
 ## Author
 
 **Aurora Avery** · Version 1.0.0
